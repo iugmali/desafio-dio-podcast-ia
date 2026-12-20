@@ -4,7 +4,7 @@
 
 Podcast sobre JavaScript desenvolvido com auxílio de IA.
 
-### Arquivo gerado
+### Arquivo gerado em output
 
 Episódio - split, join e replace: o trio que resolve 90% dos problemas com texto
 
